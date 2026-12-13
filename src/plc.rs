@@ -22,11 +22,11 @@
 //! over the prose of clauses IV.5 / IV.6. Both the signal path
 //! (extrapolation, muting, filters, state updates) and the analysis
 //! stage (LP / LTP / classification) therefore run entirely in the
-//! ITU-T G.191 STL basic-operator arithmetic ([`crate::basicop`],
+//! ITU-T G.191 STL basic-operator arithmetic (`crate::basicop`,
 //! semantics from the staged `docs/audio/g722/basic-operators/`
 //! notes) on the staged Appendix IV Q-format data tables
-//! ([`crate::plc_tables`], from `docs/audio/g722/tables/`). The
-//! fixed-point analysis machinery lives in [`crate::plc_analysis`].
+//! (`crate::plc_tables`, from `docs/audio/g722/tables/`). The
+//! fixed-point analysis machinery lives in `crate::plc_analysis`.
 //!
 //! ## Provenance
 //!
